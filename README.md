@@ -1,2 +1,51 @@
-# awesome-instinct-skills
-A curated collection of production-ready skills, multi-agent workflows, and strict guardrails for Instinct AI agents.
+# 🧠 Awesome Instinct Skills
+
+![Awesome](https://awesome.re/badge.svg)
+![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)
+![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)
+
+A curated collection of modular skills, structured system instructions, and multi-agent workflows designed for Instinct AI agents.
+
+---
+
+## 🎯 Overview
+As autonomous AI agents move into daily workflows, raw prompting is no longer enough. This repository provides structured, constraint-driven Skills that help Instinct agents execute tasks reliably, prevent hallucinations, and collaborate safely across messaging channels like Telegram.
+
+---
+
+## 📂 Skill Categories
+
+### 🤖 1. Multi-Agent & Telegram Orchestration
+Skills designed for connecting two or more agents (e.g., Maker & Reviewer setups) without causing infinite reply loops.
+* Task Router & Planner *(Coming Soon)* — Breaks complex requests into atomic subtasks with clear stop conditions.
+* Peer Reviewer & Loop Breaker *(Coming Soon)* — Audits another agent's output in shared channels and enforces a strict max-turn termination rule.
+
+### 🛡️ 2. Quality Assurance & Hallucination Auditing
+Strict evaluation protocols inspired by RLHF standards.
+* Fact-Check & Constraint Auditor *(Coming Soon)* — Verifies outputs against negative constraints and flags unsupported claims.
+* Rubric Grader *(Coming Soon)* — Scores generated drafts using a structured 0–2 severity rubric before final delivery.
+
+### 🔬 3. Scientific & Clinical Research Support
+Domain-specific skills built with strict safety and non-diagnostic guardrails.
+* Medical Literature Summarizer *(Coming Soon)* — Extracts key findings, methodology, and limitations from clinical papers without extrapolating medical advice.
+* Drug & Terminology Verifier *(Coming Soon)* — Cross-checks pharmaceutical terminology and formatting precision.
+
+### 🌐 4. Bilingual Localization & Content (AR / EN)
+Context-aware linguistic workflows beyond literal translation.
+* Technical & Medical Localizer (EN ↔ AR) *(Coming Soon)* — Preserves domain nuance, terminology accuracy, and clean formatting across Arabic and English.
+
+---
+
+## 🚀 How to Use These Skills
+1. Browse the skill files inside the /skills directory.
+2. Copy the structured Skill Prompt / Instructions block from the desired .md file.
+3. Paste or load the skill into your Instinct agent configuration or workspace instructions.
+4. *(Security Tip)* Never hardcode private API keys, bot tokens, or sensitive personal/patient data inside shared skill files, and review your agent's data-training privacy settings before deployment.
+
+---
+
+## 🤝 Contributing
+Contributions, new skill templates, and workflow optimizations are welcome! Feel free to open an Issue or submit a Pull Request following clean, constraint-driven prompt formatting.
+
+---
+*Curated and maintained by Mounir S. Hassan — Clinical Pharmacist, AI Quality Evaluator, and Author of Prescriptive AI.*
