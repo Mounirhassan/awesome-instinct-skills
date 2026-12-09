@@ -17,22 +17,22 @@ As autonomous AI agents move into daily workflows, raw prompting is no longer en
 
 ### 🤖 1. Multi-Agent & Telegram Orchestration
 Skills designed for connecting two or more agents (e.g., Maker & Reviewer setups) without causing infinite reply loops.
-* Task Router & Planner *(Coming Soon)* — Breaks complex requests into atomic subtasks with clear stop conditions.
-* Peer Reviewer & Loop Breaker *(Coming Soon)* — Audits another agent's output in shared channels and enforces a strict max-turn termination rule.
+* [Peer Reviewer & Loop Breaker](skills/peer-reviewer-loop-breaker.md) — Audits another agent's output in shared channels and enforces a strict max-turn termination rule.
+* [Task Router & Planner](skills/task-router-planner.md) — Breaks complex requests into atomic subtasks with clear stop conditions.
 
 ### 🛡️ 2. Quality Assurance & Hallucination Auditing
 Strict evaluation protocols inspired by RLHF standards.
-* Fact-Check & Constraint Auditor *(Coming Soon)* — Verifies outputs against negative constraints and flags unsupported claims.
-* Rubric Grader *(Coming Soon)* — Scores generated drafts using a structured 0–2 severity rubric before final delivery.
+* [Fact-Check & Constraint Auditor](skills/fact-check-constraint-auditor.md) — Verifies outputs against negative constraints and flags unsupported claims.
+* [Rubric Grader](skills/rubric-grader.md) — Scores generated drafts using a structured 0–2 severity rubric before final delivery.
 
 ### 🔬 3. Scientific & Clinical Research Support
 Domain-specific skills built with strict safety and non-diagnostic guardrails.
-* Medical Literature Summarizer *(Coming Soon)* — Extracts key findings, methodology, and limitations from clinical papers without extrapolating medical advice.
-* Drug & Terminology Verifier *(Coming Soon)* — Cross-checks pharmaceutical terminology and formatting precision.
+* [Medical Literature Summarizer](skills/medical-literature-summarizer.md) — Extracts key findings, methodology, and limitations from clinical papers without extrapolating medical advice.
+* [Drug & Terminology Verifier](skills/drug-terminology-verifier.md) — Cross-checks pharmaceutical terminology, LASA risks, and ISMP formatting precision.
 
 ### 🌐 4. Bilingual Localization & Content (AR / EN)
 Context-aware linguistic workflows beyond literal translation.
-* Technical & Medical Localizer (EN ↔ AR) *(Coming Soon)* — Preserves domain nuance, terminology accuracy, and clean formatting across Arabic and English.
+* [Technical & Medical Localizer (EN ↔ AR)](skills/technical-medical-localizer.md) — Preserves domain nuance, terminology accuracy, and clean formatting across Arabic and English.
 
 ---
 
